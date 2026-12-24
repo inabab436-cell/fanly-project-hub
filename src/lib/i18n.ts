@@ -9,11 +9,14 @@ const ar = {
   switchTo: "English",
   timeLocale: "ar-u-nu-latn",
 
-  homeTagline: "اختر فنانتك، ودردش مع معجب يحبّها مثلك.",
   start: "ابدأ",
   chats: "الدردشات",
   matchLabel: "أنت ومعجب آخر تحبّان الفنانة نفسها",
   homeEyebrow: "دردشة المعجبين",
+  homeTitle: "اختر فنانتك،",
+  homeTitleAccent: "ودردش مع معجب يحبّها مثلك.",
+  homeSteps: ["اختر فنانتك", "نجد لك معجبًا", "ابدأ الدردشة"],
+  homeArtists: (n: number) => `${n} فنانة بانتظارك`,
 
   pickTitle: "من فنانتك؟",
   pickHint: "اختر فنانتك المفضلة.",
@@ -99,11 +102,14 @@ const en: Strings = {
   switchTo: "العربية",
   timeLocale: "en",
 
-  homeTagline: "Pick your artist and chat with a fan who loves her too.",
   start: "Start",
   chats: "Chats",
   matchLabel: "You and another fan love the same artist",
   homeEyebrow: "Fan chat",
+  homeTitle: "Pick your artist,",
+  homeTitleAccent: "and chat with a fan who loves her too.",
+  homeSteps: ["Pick your artist", "We find a fan", "Start chatting"],
+  homeArtists: (n) => `${n} artists waiting for you`,
 
   pickTitle: "Who is your artist?",
   pickHint: "Pick your favorite artist.",

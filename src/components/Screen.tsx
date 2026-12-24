@@ -1,5 +1,6 @@
 import type { ReactNode } from "react";
 import { Link } from "@tanstack/react-router";
+import { Languages } from "lucide-react";
 import { setLang, useT } from "@/lib/i18n";
 import { cn } from "@/lib/utils";
 
@@ -22,7 +23,7 @@ export function Wordmark({ className }: { className?: string }) {
         className,
       )}
     >
-      <span aria-hidden="true" className="size-2 rounded-full bg-primary" />
+      <span aria-hidden="true" className="size-2.5 rounded-full bg-brand" />
       Fanly
     </Link>
   );
@@ -38,21 +39,24 @@ export function LangToggle({ className }: { className?: string }) {
       lang={next}
       onClick={() => setLang(next)}
       className={cn(
-        "inline-flex h-9 items-center rounded-full border px-3.5 text-xs text-muted-foreground transition active:bg-card",
+        "inline-flex h-9 items-center gap-1.5 rounded-xl border bg-card/60 px-3 text-xs text-foreground/80 transition active:bg-card",
         className,
       )}
     >
+      <Languages aria-hidden="true" className="size-3.5 text-rose" strokeWidth={1.75} />
       {t.switchTo}
     </button>
   );
 }
 
+/** Main action: the one gradient pill on a screen. */
 export const primaryButton =
-  "inline-flex h-14 w-full items-center justify-center rounded-full bg-primary px-6 text-base font-medium text-primary-foreground shadow-soft transition active:scale-[0.98] disabled:bg-secondary disabled:text-muted-foreground disabled:shadow-none disabled:active:scale-100";
+  "inline-flex h-14 w-full items-center justify-center gap-2 rounded-full bg-brand px-6 text-base font-bold text-primary-foreground shadow-glow transition active:scale-[0.98] disabled:bg-none disabled:bg-secondary disabled:font-medium disabled:text-muted-foreground disabled:shadow-none disabled:active:scale-100";
 
-/** Secondary action: an outlined pill that stays in the background. */
+/** Secondary action: a soft-cornered outlined button that stays in the background. */
 export const quietButton =
-  "inline-flex h-12 items-center justify-center rounded-full border bg-card px-7 text-sm font-medium text-foreground/90 transition active:scale-[0.98] disabled:opacity-50";
+  "inline-flex h-12 items-center justify-center gap-2 rounded-2xl border border-halo/40 bg-card px-7 text-sm font-medium text-foreground/90 transition active:scale-[0.98] active:bg-secondary disabled:opacity-50";
 
+/** Small tool: a rounded square holding one icon. */
 export const iconButton =
-  "inline-flex size-10 shrink-0 items-center justify-center rounded-full bg-card text-foreground/75 transition active:bg-secondary";
+  "inline-flex size-10 shrink-0 items-center justify-center rounded-xl border bg-card text-foreground/80 transition active:bg-secondary";
