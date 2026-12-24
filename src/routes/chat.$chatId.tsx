@@ -83,7 +83,7 @@ function ChatScreen() {
         </Link>
         <Monogram artist={artist} className="size-10 text-base" />
         <div className="min-w-0 flex-1 ps-1.5">
-          <p className="truncate text-[0.9375rem] font-medium leading-tight">{alias}</p>
+          <p className="truncate text-sm font-medium leading-tight">{alias}</p>
           <p className="truncate text-xs text-muted-foreground">{t.fanOf(name)}</p>
         </div>
 
@@ -152,7 +152,7 @@ function ChatScreen() {
 
       <main className="flex-1 overflow-y-auto overscroll-contain px-4 py-5">
         <div className="mb-6 flex justify-center">
-          <span className="inline-flex items-center gap-2 rounded-full bg-tint/60 py-1.5 ps-1.5 pe-4 text-[0.8125rem] text-foreground/85">
+          <span className="inline-flex items-center gap-2 rounded-full bg-tint/60 py-1.5 ps-1.5 pe-4 text-xs text-foreground/85">
             <Monogram artist={artist} className="size-6 text-xs" />
             {t.bothLove(name)}
           </span>
@@ -163,7 +163,7 @@ function ChatScreen() {
             <li key={m.id} className={cn("flex", m.from === "me" ? "rtl:justify-start ltr:justify-end" : "rtl:justify-end ltr:justify-start")}>
               <p
                 className={cn(
-                  "max-w-[78%] whitespace-pre-wrap break-words rounded-[1.375rem] px-4 py-2.5 text-[0.9375rem] leading-relaxed",
+                  "max-w-[78%] whitespace-pre-wrap break-words rounded-[1.375rem] px-3.5 py-2 text-[0.8125rem] leading-relaxed",
                   m.from === "me"
                     ? "rounded-br-md bg-primary text-primary-foreground"
                     : "rounded-bl-md bg-card",
