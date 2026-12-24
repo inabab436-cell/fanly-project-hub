@@ -158,15 +158,15 @@ function ChatScreen() {
           </span>
         </div>
 
-        <ol className="flex flex-col gap-2.5">
+        <ol className="flex flex-col gap-2">
           {chat.messages.map((m) => (
             <li key={m.id} className={cn("flex", m.from === "me" ? "rtl:justify-start ltr:justify-end" : "rtl:justify-end ltr:justify-start")}>
               <p
                 className={cn(
-                  "max-w-[78%] whitespace-pre-wrap break-words rounded-[1.375rem] px-4 py-2.5 text-[0.9375rem] leading-[1.8]",
+                  "max-w-[78%] whitespace-pre-wrap break-words rounded-[1.375rem] px-4 py-2.5 text-sm leading-relaxed",
                   m.from === "me"
-                    ? "rounded-br-md bg-bubble text-foreground"
-                    : "rounded-bl-md bg-secondary text-foreground/90",
+                    ? "rounded-br-md bg-primary text-primary-foreground"
+                    : "rounded-bl-md bg-card",
                 )}
               >
                 {m.text}

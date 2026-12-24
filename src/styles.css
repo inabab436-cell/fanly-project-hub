@@ -36,7 +36,6 @@
   --font-display: "Almarai", ui-sans-serif, system-ui, sans-serif;
   --color-halo: var(--halo);
   --color-tint: var(--tint);
-  --color-bubble: var(--bubble);
   --color-rose: var(--rose);
   --color-gold: var(--gold);
   --shadow-glow: var(--shadow-glow);
@@ -104,8 +103,6 @@
   /* Halo: the quiet accent line and ring. Tint: a faintly coloured surface. */
   --halo: oklch(0.74 0.08 278);
   --tint: oklch(0.32 0.045 278);
-  /* The sender's own chat bubble: a deep violet that is easy on the eyes. */
-  --bubble: oklch(0.42 0.085 282);
   /* Rose and gold: the two warm accents that break up the violet. */
   --rose: oklch(0.76 0.13 2);
   --gold: oklch(0.86 0.1 82);
