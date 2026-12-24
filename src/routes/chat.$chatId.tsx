@@ -163,7 +163,7 @@ function ChatScreen() {
             <li key={m.id} className={cn("flex", m.from === "me" ? "rtl:justify-start ltr:justify-end" : "rtl:justify-end ltr:justify-start")}>
               <p
                 className={cn(
-                  "max-w-[78%] whitespace-pre-wrap break-words rounded-[1.375rem] px-4 py-2.5 text-sm leading-relaxed",
+                  "max-w-[78%] whitespace-pre-wrap break-words rounded-[1.375rem] px-4 py-2.5 font-chat text-sm leading-[1.75]",
                   m.from === "me"
                     ? "rounded-br-md bg-primary text-primary-foreground"
                     : "rounded-bl-md bg-card",
@@ -194,7 +194,7 @@ function ChatScreen() {
           placeholder={t.writeMessage}
           autoComplete="off"
           enterKeyHint="send"
-          className="h-12 min-w-0 flex-1 rounded-full border border-transparent bg-card px-5 text-base outline-hidden transition placeholder:text-muted-foreground focus-visible:border-ring"
+          className="h-12 min-w-0 flex-1 rounded-full border border-transparent bg-card px-5 font-chat text-base outline-hidden transition placeholder:text-muted-foreground focus-visible:border-ring"
         />
         <button
           type="submit"

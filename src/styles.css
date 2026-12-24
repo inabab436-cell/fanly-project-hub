@@ -34,6 +34,8 @@
 @theme inline {
   --font-sans: "Almarai", ui-sans-serif, system-ui, sans-serif;
   --font-display: "Almarai", ui-sans-serif, system-ui, sans-serif;
+  /* Chat messages and the message box only: a softer text face for long reading. */
+  --font-chat: "IBM Plex Sans Arabic", "Almarai", ui-sans-serif, system-ui, sans-serif;
   --color-halo: var(--halo);
   --color-tint: var(--tint);
   --color-rose: var(--rose);
