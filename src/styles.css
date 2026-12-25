@@ -43,9 +43,6 @@
   --color-gold: var(--gold);
   --shadow-glow: var(--shadow-glow);
   --shadow-soft: var(--shadow-soft);
-  --color-google-button: #131314;
-  --color-google-button-border: #8E918F;
-  --color-google-button-text: #E3E3E3;
   --radius-sm: calc(var(--radius) - 4px);
   --radius-md: calc(var(--radius) - 2px);
   --radius-lg: var(--radius);
@@ -178,17 +175,6 @@
 /* The brand gradient, as a fill and as coloured text. */
 @utility bg-brand {
   background-image: var(--gradient-primary);
-}
-
-/* Google's prescribed dark theme; keep provider branding distinct from Fanly. */
-@utility google-sign-in {
-  background-color: var(--color-google-button);
-  border-color: var(--color-google-button-border);
-  color: var(--color-google-button-text);
-  &:hover, &:active {
-    background-color: var(--color-google-button);
-    color: var(--color-google-button-text);
-  }
 }
 
 @utility text-brand {

@@ -3,7 +3,6 @@ import { createFileRoute, Link, useNavigate } from "@tanstack/react-router";
 import { ArrowUp, Ban, ChevronRight, Flag } from "lucide-react";
 import { toast } from "sonner";
 import { Monogram } from "@/components/Monogram";
-import { SaveChatSuggestion } from "@/components/SaveChatSuggestion";
 import { Screen, iconButton, primaryButton } from "@/components/Screen";
 import {
   AlertDialog,
@@ -151,7 +150,7 @@ function ChatScreen() {
         </AlertDialog>
       </header>
 
-      <main className="min-h-0 flex-1 overflow-y-auto overscroll-contain px-4 py-5">
+      <main className="flex-1 overflow-y-auto overscroll-contain px-4 py-5">
         <div className="mb-6 flex justify-center">
           <span className="inline-flex items-center gap-2 rounded-full bg-tint/60 py-1.5 ps-1.5 pe-4 text-[0.8125rem] text-foreground/85">
             <Monogram artist={artist} className="size-6 text-xs" />
@@ -187,9 +186,7 @@ function ChatScreen() {
         <div ref={endRef} />
       </main>
 
-      <div className="shrink-0 px-3 pb-3"><SaveChatSuggestion key={chat.id} chats={[chat]} /></div>
-
-      <form onSubmit={submit} className="flex shrink-0 items-center gap-2 border-t border-border/60 bg-background px-3 pt-3 pb-safe">
+      <form onSubmit={submit} className="flex items-center gap-2 border-t border-border/60 bg-background px-3 pt-3 pb-safe">
         <input
           value={draft}
           onChange={(e) => setDraft(e.target.value)}
